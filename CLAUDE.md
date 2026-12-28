@@ -4,7 +4,7 @@ Ruby gem for building RabbitMQ consumers using Bunny.
 
 ## Stack
 
-- **Ruby** 4.0.x (see `.tool-versions`)
+- **Ruby** 4.1.x (see `.tool-versions`)
 - **Bunny** >= 3.0.0 — AMQP client
 - **connection_pool** ~> 3.0 — thread-safe channel pools for publishers
 - **json** >= 2.9.0 — JSON serialization in middleware
