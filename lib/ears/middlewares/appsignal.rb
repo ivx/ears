@@ -28,11 +28,11 @@ module Ears
 
       attr_reader :namespace, :class_name
 
-      def start_transaction(&block)
+      def start_transaction(&)
         ::Appsignal.monitor(
           namespace: namespace,
           action: "#{class_name}#work",
-        ) { ::Appsignal.instrument('process_message.ears', &block) }
+        ) { ::Appsignal.instrument('process_message.ears', &) }
       end
     end
   end

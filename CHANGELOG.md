@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.28.0 (2026-12-28)
+
+- Drop support for Ruby 3.3 (legacy maintenance); require Ruby `>= 3.4.0`
+
 ## 0.27.0 (2026-10-02)
 
 ### Changed
