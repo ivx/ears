@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    ears (0.27.0)
+    ears (0.28.0)
       bunny (>= 3.0.0)
       connection_pool (~> 3.0)
       json (>= 2.9.0)
@@ -97,7 +97,7 @@ DEPENDENCIES
   rubocop
   rubocop-rake
   rubocop-rspec
-  simplecov (< 1.4)
+  simplecov
   syntax_tree
   yard
 
@@ -108,7 +108,7 @@ CHECKSUMS
   bunny (3.6.0) sha256=64deb9bbcf1110d736a20ad03c69bde1671a8b30b0c366e8ac1438019af6f230
   connection_pool (3.0.3) sha256=e0f8ee3ee0039396753e06e8a2dde0ef028e40f7df29e97f57da7577c489cb5e
   diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
-  ears (0.27.0)
+  ears (0.28.0)
   json (2.21.2) sha256=1f1d3b7cf2b3ba1a69beca0bb6db13d5438b80bff3cd54cdaaa620b9b07c1c6a
   language_server-protocol (3.17.0.6) sha256=5ef2c0c138f8267e1bc631d3328347d354f96724b0af22f2c79516120443b7f0
   lint_roller (1.1.0) sha256=2c0c845b632a7d172cb849cc90c1bce937a28c5c8ccccb50dfd46a485003cc87

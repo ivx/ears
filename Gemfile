@@ -12,9 +12,7 @@ group :test do
   gem 'rubocop', require: false
   gem 'rubocop-rake', require: false
   gem 'rubocop-rspec', require: false
-  # simplecov 1.4.0 requires Ruby >= 3.4, while this gem supports Ruby 3.3.
-  # Remove this pin once required_ruby_version is >= 3.4.
-  gem 'simplecov', '< 1.4'
+  gem 'simplecov'
   gem 'syntax_tree', require: false
   gem 'yard', require: false
 end
